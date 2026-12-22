@@ -1,5 +1,8 @@
 # zhinst-toolkit Changelog
 
+## Version 1.6.0
+* Drop support for Python 3.10
+
 ## Version 1.5.0
 * Update to Python 3.15
 * Speed up node access by looking up node paths without wildcards directly
