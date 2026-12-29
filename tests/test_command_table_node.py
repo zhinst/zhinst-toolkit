@@ -63,6 +63,20 @@ def test_correct_ct_node_schema_loaded(shfsg_no_ct_schema):
         )
 
 
+@pytest.mark.parametrize("device_type", ["HDAWG8", "SHFSG8", "SHFQC"])
+def test_fallback_schema_boolean_defaults(command_table_node, device_type):
+    node = CommandTableNode(
+        command_table_node.root,
+        command_table_node.raw_tree,
+        device_type=device_type,
+    )
+    definitions = node.load_validation_schema()["definitions"]
+    assert definitions["header"]["properties"]["partial"]["default"] is False
+    assert definitions["playzero"]["default"] is False
+    for field in ("phase", "amplitude"):
+        assert definitions[field]["properties"]["increment"]["default"] is False
+
+
 @pytest.mark.parametrize(
     "payload, validate",
     [
