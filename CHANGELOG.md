@@ -1,5 +1,8 @@
 # zhinst-toolkit Changelog
 
+## Unreleased
+* Use boolean defaults in the bundled HDAWG, SHFSG and SHFQC command table schemas (#240).
+
 ## Version 1.6.0
 * Drop support for Python 3.10
 

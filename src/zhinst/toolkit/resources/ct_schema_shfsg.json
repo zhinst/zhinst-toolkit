@@ -16,7 +16,7 @@
         "partial": {
           "description": "Set to true for incremental table updates",
           "type": "boolean",
-          "default": "false"
+          "default": false
         },
         "userString": {
           "description": "User-definable label",
@@ -128,7 +128,7 @@
     "playzero": {
       "description": "Play a zero-valued waveform for specified length of waveform, equivalent to the playZero sequencer instruction",
       "type": "boolean",
-      "default": "false"
+      "default": false
     },
     "phase": {
       "properties": {
@@ -139,7 +139,7 @@
         "increment": {
           "description": "Set to true for incremental phase value, or to false for absolute",
           "type": "boolean",
-          "default": "false"
+          "default": false
         }
       },
       "additionalProperties": false,
@@ -160,7 +160,7 @@
         "increment": {
           "description": "Set to true for incremental amplitude value, or to false for absolute",
           "type": "boolean",
-          "default": "false"
+          "default": false
         }
       },
       "additionalProperties": false,
